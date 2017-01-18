@@ -1,2 +1,1 @@
-1/13/2017
--desrosic created this page
+![](https://github.com/kujawaj/bootcamp-git/blob/master/gitlg.PNG)
