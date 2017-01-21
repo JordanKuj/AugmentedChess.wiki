@@ -5,6 +5,7 @@ Just a note question marks at the end of a data type means the property can be n
 - NumberOfTurns:int
 - LastMoveMade:DateTime
 - WinningColor:Byte     //(1==Black,-1==White)
+- BoardStates:Board[]
 
 ***
 ###Board _//This class represents snapshots of the board_
