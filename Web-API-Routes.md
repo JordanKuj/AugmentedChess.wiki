@@ -1,4 +1,4 @@
-DataTypes
+[Data Types](https://github.com/kujawaj/AugmentedChess/wiki/Web-API-Data-Types)
 
 # /Board
 ## GET
