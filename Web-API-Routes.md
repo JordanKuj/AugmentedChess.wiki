@@ -6,12 +6,16 @@
 ## POST
 - /{GameID}/{Board} This will be for the monitoring service to post board snap shots
 ## DELETE
+
 ***
+
 # /Account
 ## GET
 ## POST
 ## DELETE
+
 ***
+
 # /Game
 ## GET
 - gets current game 
