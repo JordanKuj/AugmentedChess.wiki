@@ -1,3 +1,5 @@
+DataTypes
+
 # /Board
 ## GET
 ## POST
