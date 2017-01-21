@@ -13,6 +13,6 @@
 # /Game
 ## GET
 - gets current game ID
-- /FromDate gets a list of game ids from a specific date
+- /FromDate gets a list of games from a specific date
 -
  
