@@ -3,6 +3,8 @@
     * 1 hr Roughing out the web api
 * 1-23-2017
     * 3 hr setting up some initial core code for the project.
+* 1-24-2017
+    * 2 hr familiarizing my self with the aforge library(image processing).
 
 
 
