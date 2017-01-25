@@ -11,3 +11,8 @@
 1/23/2017
 
 -Google Hangouts meeting with Jordan to determine responsibilities and sensor to game logic interface. (30 min)
+
+
+1/24/2017
+
+-added movesets to pieces, began implementing game logic. (3hr 15 min)
