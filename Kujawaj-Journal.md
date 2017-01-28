@@ -8,7 +8,7 @@
 * 1-25-2017
     * 2.5 spent most of this time learning about image manipulation in order to filter out necessary data for edge detection.
 * 1-26-2017
-    * 2 hrs implementing image processing techniques to produce clean edge images.![](https://drive.google.com/file/d/0B3-uwtq5paiTZzZua2tvVHRQSjA/view) 
+    * 2 hrs implementing image processing techniques to produce clean edge images.![](https://lh4.googleusercontent.com/hFN2vLigYMh3JFgXUxMFZRIc64m4TuW2VIuG7uTtIuKVc4nTfLoTZbgTUQIHFIgfLOyDJzBfvBr1pOo=w1920-h990) 
 
 
 
