@@ -1,4 +1,4 @@
-Total Time: 3 hours
+Total Time: 3.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -11,3 +11,7 @@ GitHub bootcamp tutorial
 1/29/2017
 7:00 PM - 9:30 PM
 Feasibility study and created beginnings of database
+
+1/30/2017
+11:30 AM - 12:00 PM
+Feasibility study
