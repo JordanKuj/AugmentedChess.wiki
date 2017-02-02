@@ -1,4 +1,4 @@
-Total Time: 3.5 hours
+Total Time: 7 hours
 
 1/13/2017
 -desrosic created this page
