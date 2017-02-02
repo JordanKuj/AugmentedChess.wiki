@@ -13,5 +13,25 @@ GitHub bootcamp tutorial
 Feasibility study and created beginnings of database
 
 1/30/2017
+
 11:30 AM - 12:00 PM
+
 Feasibility study
+
+5:00 PM - 6:00 PM
+
+Team meeting
+
+2/1/2017
+
+3:00 PM - 4:00 PM
+
+Began database/API code
+
+5:00 PM - 6:00 PM
+
+Team meeting
+
+7:00 PM - 10:30 PM
+
+Worked on database/API
