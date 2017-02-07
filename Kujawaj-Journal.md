@@ -9,6 +9,14 @@
     * 2.5 spent most of this time learning about image manipulation in order to filter out necessary data for edge detection.
 * 1-26-2017
     * 2 hrs implementing image processing techniques to produce clean edge images.![](https://lh4.googleusercontent.com/hFN2vLigYMh3JFgXUxMFZRIc64m4TuW2VIuG7uTtIuKVc4nTfLoTZbgTUQIHFIgfLOyDJzBfvBr1pOo=w1920-h990) 
+* 1-27-2017
+    * 1 hr team meeting
+* 1-30-2017
+    * 1 hr team meeting
+* 2-5-2017
+    * 1 hr working on image tracking again
+* 2-6-2017
+    * 2.5 hr figured out quadrilateral transformation to square up images for recognition
 
 
 
