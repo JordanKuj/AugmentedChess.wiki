@@ -15,4 +15,20 @@
 
 1/24/2017
 
--added movesets to pieces, began implementing game logic. (3hr 15 min)
+-added movesets to pieces, began implementing game logic. (3 hr 15 min)
+
+1/30/2017
+
+-team meeting (1 hr)
+
+2/01/2017
+
+-team meeting (1 hr)
+
+2/05/2017
+
+-created new class for pieces to hold color and name.  Need to implement interface. (1 hr)
+
+2/06/2017
+
+-created new board class to hold pieces, check if a move was made and if the move is valid.  Need to implement interface. (3 hr)
