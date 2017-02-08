@@ -1,4 +1,4 @@
-**We need a running tally of your total hours! -JRE**
+# Note: We need a running tally of your total hours! -JRE
 
 
 * 1-20-2017
