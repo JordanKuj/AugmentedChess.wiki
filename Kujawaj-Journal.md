@@ -20,9 +20,9 @@
     * 1 hr working on image tracking again
 * 2-6-2017
     * 2.5 hr figured out quadrilateral transformation to square up images for recognition
-*2-7-2017
+* 2-7-2017
     * 1 hr Group meeting 
-*2-13-2017
+* 2-13-2017
     * 3 hr got the glyph calculation working correctly. Now the web cam is able to break a glyph image down to a simple 2d array.
 
 
