@@ -8,7 +8,8 @@
 
 1/18/2017
 
--completed bootcamp-git tutorial. (1 hr)![git screenshot](https://github.com/desrosic/bootcamp-git/blob/master/Screenshot.png)
+-completed bootcamp-git tutorial. (1 hr)
+![git screenshot](https://github.com/desrosic/bootcamp-git/blob/master/Screenshot.png)
 
 
 1/23/2017
@@ -39,3 +40,5 @@
 2/14/2017
 
 -added method to return possible movesets of pieces, added method to check for collisions on gameboard, added method to handle knight jumping over squares without interfering with pieces on those squares. (2 hr)
+
+Total Hours (13)
