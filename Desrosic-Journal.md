@@ -35,3 +35,7 @@
 2/06/2017
 
 -created new board class to hold pieces, check if a move was made and if the move is valid.  Need to implement interface. (3 hr)
+
+2/14/2017
+
+-added method to return possible movesets of pieces, added method to check for collisions on gameboard, added method to handle knight jumping over squares without interfering with pieces on those squares. (2 hr)
