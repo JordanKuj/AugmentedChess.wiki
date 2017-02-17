@@ -41,4 +41,8 @@
 
 -added method to return possible movesets of pieces, added method to check for collisions on gameboard, added method to handle knight jumping over squares without interfering with pieces on those squares. (2 hr)
 
-Total Hours (13)
+2/16/2017
+
+-finished move method to check collisions in each square between start and end.  handles knight with direct jump to square need to add checks for legality. (2 hr) 
+
+Total Hours (15)
