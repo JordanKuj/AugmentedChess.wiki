@@ -1,6 +1,3 @@
-# NOTE: We need a running tally of your total hours! -JRE
-
-
 1/13/2017
 
 -Created initial wiki pages on GitHub. (~10 min)
@@ -45,4 +42,7 @@
 
 -finished move method to check collisions in each square between start and end.  handles knight with direct jump to square need to add checks for legality. (2 hr) 
 
-Total Hours (15)
+2/19/2017
+
+-created console app to demonstrate chess logic. (3 hr)
+Total Hours (18)
