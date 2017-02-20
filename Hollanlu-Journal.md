@@ -1,4 +1,4 @@
-Total Time: 14.5 hours
+Total Time: 19.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -56,3 +56,7 @@ Worked on database/API
 
 9:00 PM - 12:00 AM
 Worked on database/API
+
+2/19/2017
+4:00 PM - 9:00 PM
+Final work for sprint 1, sprint 1 report
