@@ -24,7 +24,12 @@
     * 1 hr Group meeting 
 * 2-13-2017
     * 3 hr got the glyph calculation working correctly. Now the web cam is able to break a glyph image down to a simple 2d array.
+* 2-16-2017
+    * 1 hr team meeting
+* 2-19-2017
+    * 2 hrs refactored the glyph recognition code and fixed the main form webcam displays
 
+23 hrs total
 
 
 ![](https://github.com/kujawaj/bootcamp-git/blob/master/gitlg.PNG)
