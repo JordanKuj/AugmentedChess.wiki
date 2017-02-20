@@ -45,4 +45,5 @@
 2/19/2017
 
 -created console app to demonstrate chess logic. (3 hr)
+
 Total Hours (18)
