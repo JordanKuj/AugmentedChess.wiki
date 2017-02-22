@@ -1,4 +1,3 @@
-[presentation](https://docs.google.com/presentation/d/1ypmfBLRwW9CLPfm16VdebqnQHTciEo_scGsClSHzXZE/edit?usp=sharing)
 
 # Sprint 1 Report
 Prepared by
@@ -33,3 +32,4 @@ We believe in the next sprint
 ### Conclusion
 We have made good progress during our first sprint. We have the skeleton of our project completed and are ready to begin the second sprint. Progress at the beginning of the sprint was slow, as we all had many new things to learn quickly, but our speed picked up towards the end of the sprint once we learned them.
 
+[presentation](https://docs.google.com/presentation/d/1ypmfBLRwW9CLPfm16VdebqnQHTciEo_scGsClSHzXZE/edit?usp=sharing)
