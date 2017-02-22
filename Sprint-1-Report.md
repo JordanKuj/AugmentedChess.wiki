@@ -9,6 +9,7 @@ For sprint 1, our team’s goals were:
 * To have a functional/laid out web API
 * To have testable game state comparison code
 * To have glyph recognition working
+
 ### Progress Reflection:
 So far we have:
 * A functional web API
