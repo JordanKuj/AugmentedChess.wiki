@@ -1,4 +1,4 @@
-Total Hours (19)
+Total Hours (19.5)
 
 1/13/2017
 
@@ -50,3 +50,6 @@ Total Hours (19)
 
 -created console app to demonstrate chess logic. (3 hr)
 
+2/27/2017
+
+created and added board state issues to pipeline. (0.5 hr)
