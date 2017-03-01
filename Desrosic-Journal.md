@@ -1,4 +1,4 @@
-Total Hours (19.5)
+Total Hours (22)
 
 1/13/2017
 
@@ -53,3 +53,9 @@ Total Hours (19.5)
 2/27/2017
 
 created and added board state issues to pipeline. (0.5 hr)
+
+2/28/2017
+
+team meeting (0.5 hr)
+
+research on c# unit testing (2 hr)
