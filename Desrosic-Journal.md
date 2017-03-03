@@ -1,4 +1,4 @@
-Total Hours (22)
+Total Hours (25.5)
 
 1/13/2017
 
@@ -52,10 +52,16 @@ Total Hours (22)
 
 2/27/2017
 
-created and added board state issues to pipeline. (0.5 hr)
+-created and added board state issues to pipeline. (0.5 hr)
 
 2/28/2017
 
-team meeting (0.5 hr)
+-team meeting (0.5 hr)
 
-research on c# unit testing (2 hr)
+-research on c# unit testing (2 hr)
+
+3/02/2017
+
+-team meeting on google hangouts (0.5 hr)
+
+-change stepthrough functions to work with capture logic (3 hr)
