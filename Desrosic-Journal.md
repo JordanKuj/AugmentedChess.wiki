@@ -1,4 +1,4 @@
-Total Hours (25.5)
+Total Hours (31)
 
 1/13/2017
 
@@ -65,3 +65,13 @@ Total Hours (25.5)
 -team meeting on google hangouts (0.5 hr)
 
 -change stepthrough functions to work with capture logic (3 hr)
+
+3/07/2017
+
+-team meeting (0.5 hr)
+
+3/09/2017
+
+-change stepthrough methods to recursive (1 hr)
+
+-create boardstate comparison function (4 hr)
