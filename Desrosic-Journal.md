@@ -1,4 +1,4 @@
-Total Hours (31)
+Total Hours (35)
 
 1/13/2017
 
@@ -75,3 +75,7 @@ Total Hours (31)
 -change stepthrough methods to recursive (1 hr)
 
 -create boardstate comparison function (4 hr)
+
+3/10/2017
+
+-Boardstate compare now runs through validating moves if only two board positions change (4 hr)
