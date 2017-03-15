@@ -79,3 +79,7 @@ Total Hours (35)
 3/10/2017
 
 -Boardstate compare now runs through validating moves if only two board positions change (4 hr)
+
+3/13/2017
+
+-met with Jordan to discuss how the board logic would interact with the glyph reader (1 hr)
