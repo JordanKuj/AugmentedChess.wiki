@@ -34,8 +34,9 @@
     * 1 hr Chris and I went over the progress on the game state logic.
 * 3-14-2017
     * 1.5 hr group meeting Lucy and I discussed what needs to be done on the web api.
-
-29.5 hrs total
+* 3-15-2017
+    * 3 hr I've worked on the color recognitio. The glyph recognition can now properly decipher what glyphs belong to which team. I've also written the code for determining where pieces are on a grid.
+32.5 hrs total
 
 
 ![](https://github.com/kujawaj/bootcamp-git/blob/master/gitlg.PNG)
