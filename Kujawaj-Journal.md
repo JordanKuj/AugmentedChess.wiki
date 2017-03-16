@@ -29,8 +29,13 @@
 * 2-19-2017
     * 2 hrs refactored the glyph recognition code and fixed the main form webcam displays
 * 2-26-2017
-    * 4 hrs created color filters to isolate glyphs that are different colors. I created a configuration screen to fine tune settings for filters. I've added more draw panels to display the different color channels.
-27 hrs total
+    * 4 hrs created color filters to isolate glyphs that are different colors. I created a configuration screen to fine 
+* 3-13-2017
+    * 1 hr Chris and I went over the progress on the game state logic.
+* 3-14-2017
+    * 1.5 hr group meeting Lucy and I discussed what needs to be done on the web api.
+tune settings for filters. I've added more draw panels to display the different color channels.
+29.5 hrs total
 
 
 ![](https://github.com/kujawaj/bootcamp-git/blob/master/gitlg.PNG)
