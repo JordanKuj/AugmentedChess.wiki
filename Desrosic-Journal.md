@@ -1,4 +1,4 @@
-Total Hours (36)
+Total Hours (40)
 
 1/13/2017
 
@@ -83,3 +83,11 @@ Total Hours (36)
 3/13/2017
 
 -met with Jordan to discuss how the board logic would interact with the glyph reader (1 hr)
+
+3/16/2017 
+
+-team meeting to discuss progress (1 hr)
+
+3/18/2017
+
+complete castling logic excluding check (4 hr)
