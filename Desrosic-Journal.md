@@ -1,4 +1,4 @@
-Total Hours (40)
+Total Hours (45)
 
 1/13/2017
 
@@ -91,3 +91,7 @@ Total Hours (40)
 3/18/2017
 
 complete castling logic excluding check (4 hr)
+
+3/19/2017
+
+fixed state comparison so that all valid moves will be accepted (5 hr)
