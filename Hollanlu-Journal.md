@@ -1,4 +1,4 @@
-Total Time: 19.5 hours
+Total Time: 50.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -60,3 +60,43 @@ Worked on database/API
 2/19/2017
 4:00 PM - 9:00 PM
 Final work for sprint 1, sprint 1 report
+
+2/28/2017
+4 hours
+Meeting, begin work on data transfer objects, interaction with game logic
+
+3/2/2017
+3.5 hours
+Interaction with game logic, research for interaction with game logic
+
+3/7/2017
+3 hours
+Meeting, research for game logic, work on interaction with game logic
+
+3/9/2017
+3.5 hours
+Research, interaction with game logic
+
+3/13/2017
+1.5 hours
+Refactor database, research
+
+3/14/2017
+2.5 hours
+Group meeting, refactor database, work on DTOs
+
+3/15/2017
+3.5 hours
+Refactor database, work on DTOs
+
+3/17/2017
+4.5 hours
+Work on DTOs, Web API research
+
+3/19/2017
+4.5 hours
+Work on database/game logic interaction, Javascript client
+
+3/20/2017
+.5 hours
+Sprint 2 presentation
