@@ -1,4 +1,4 @@
-Total Time: 50.5 hours
+Total Time: 57.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -100,3 +100,11 @@ Work on database/game logic interaction, Javascript client
 3/20/2017
 .5 hours
 Sprint 2 presentation
+
+3/22/2017
+4 hours
+Meeting, research, API methods
+
+3/23/2017
+3 hours
+Research, API methods
