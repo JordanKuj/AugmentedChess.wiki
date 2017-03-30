@@ -99,3 +99,7 @@ fixed state comparison so that all valid moves will be accepted (5 hr)
 3/26/2017 
 
 created method to check if board state is starting position.  Started checkmate logic (2 hr)
+
+3/29/2017
+
+improved checkmate function to recognize moving king into check (2 hr)
