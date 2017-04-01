@@ -40,7 +40,12 @@
     * 1 hr I began work on the api client library
 * 3-19-2017
     * 2 hr I'm running into difficulties with the structure of the database in the webapi. So I need to hold off on the client library.
-35.5 hrs total
+* 3-28-2017
+    * 2 hr Lucy and I met up and went over the web api and fixed a lot of issues with the database code.
+* 4-1-2017
+    * 4 hr we had a group session working on the project. I got the ui for aligning the pieces to the board working. Next Im going to work on the client library now that lucy has the routes for the web api done.
+
+41.5 hrs total
 
 
 ![](https://github.com/kujawaj/bootcamp-git/blob/master/gitlg.PNG)
