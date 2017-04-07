@@ -1,4 +1,4 @@
-Total Hours (55)
+Total Hours (58)
 
 1/13/2017
 
@@ -107,3 +107,7 @@ improved checkmate function to recognize moving king into check (2 hr)
 4/01/2017
 
 meeting with team in library.  Create method to test check and checkmate.  Testing of methods for check and checkmate (8 hr)
+
+4/06/2017
+
+Created method to show all possible moves of a team.  Created test cases for knight pieces (3 hr)
