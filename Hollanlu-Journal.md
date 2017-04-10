@@ -1,4 +1,4 @@
-Total Time: 57.5 hours
+Total Time: 101.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -108,3 +108,47 @@ Meeting, research, API methods
 3/23/2017
 3 hours
 Research, API methods
+
+3/25/2017
+3 hours
+API methods
+
+3/26/2017
+1.5 hours
+API methods
+
+3/28/2017
+3 hours
+Meeting, API methods
+
+3/31/2017
+3 hours
+Meeting, API methods, API client
+
+4/1/2017
+7 hours
+Meeting, API client, conversion functions
+
+4/3/2017
+3 hours
+Web API client, conversion functions
+
+3/4/2017
+2 hours
+API client
+
+3/6/2017
+1.5 hours
+API client
+
+4/7/2012
+4 hours
+Meeting, conversion functions, move prediction
+
+4/8/2017
+2 hours
+Conversion functions
+
+4/9/2017
+7 hours
+Meeting, conversion functions, move predictions, bug fixes
