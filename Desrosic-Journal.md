@@ -1,4 +1,4 @@
-Total Hours (58)
+Total Hours (69)
 
 1/13/2017
 
@@ -111,3 +111,15 @@ meeting with team in library.  Create method to test check and checkmate.  Testi
 4/06/2017
 
 Created method to show all possible moves of a team.  Created test cases for knight pieces (3 hr)
+
+4/07/2017
+
+Meeting with team in Macinac.  worked on poster for project fair.  (2 hr)
+
+4/08/2017
+
+Finish unit tests.  find errors in checkmate function. (4 hr)
+
+4/09/2017
+
+Team meeting in library.  merging code with Jordan to take glyphs and create a boardstate.  merging code with Lucy to use show all moves function with web api (5 hr)
