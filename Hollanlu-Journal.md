@@ -1,4 +1,4 @@
-Total Time: 101.5 hours
+Total Time: 102.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -152,3 +152,11 @@ Conversion functions
 4/9/2017
 7 hours
 Meeting, conversion functions, move predictions, bug fixes
+
+4/10/2017
+.5 hours
+Poster, report, presentation
+
+4/12/2017
+.5 hours
+Poster, presentation
