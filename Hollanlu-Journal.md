@@ -1,4 +1,4 @@
-Total Time: 102.5 hours
+Total Time: 109.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -160,3 +160,15 @@ Poster, report, presentation
 4/12/2017
 .5 hours
 Poster, presentation
+
+4/14/2017
+1.5 hours
+Web API functions
+
+4/15/2017
+1 hour
+Web API functions
+
+4/23/2017
+4.5 hours
+Final code fixes, final report
