@@ -1,4 +1,4 @@
-Total Time: 109.5 hours
+Total Time: 116.5 hours
 
 1/13/2017
 -desrosic created this page
@@ -172,3 +172,11 @@ Web API functions
 4/23/2017
 4.5 hours
 Final code fixes, final report
+
+4/24/2017
+5 hours
+Video, slides, final report
+
+4/45/2017
+2 hours
+Final report
