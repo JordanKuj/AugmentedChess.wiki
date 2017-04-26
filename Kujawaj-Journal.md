@@ -44,6 +44,16 @@
     * 2 hr Lucy and I met up and went over the web api and fixed a lot of issues with the database code.
 * 4-1-2017
     * 4 hr we had a group session working on the project. I got the ui for aligning the pieces to the board working. Next Im going to work on the client library now that lucy has the routes for the web api done.
+* 4-7-2012 4 online meeting with chris and lucy. Then working on glyph code
+* 4-8-2017 2 hr Conversion functions
+* 4-9-2017 7 hr Meeting 
+* 4-15-2017 4 hr fixing some of the web api routes.
+* 4-16-2017 2 hr working on web api client library
+* 4-22-2017 3 hr finishing the web api client library
+* 4-23-2017 5 hr Final code fixes, final report, started work on a simple webpage to show off the webapi
+* 4-24-2017 5 hr worked on the video, final report and power point with lucy and chris
+* 4-25-2017 5 hr finalizing some code to make sure the client is reading and writing to the web api. Finished webapi web page demo.
+
 
 41.5 hrs total
 
